@@ -7,7 +7,7 @@
        \_`-'`---'\\__,    |_|_|_|_| |_|  \___/ \__, |\__,_|\___| \_/      ,__//`---'`-'_/
                                                |___/                       
 </pre>
-<p>
+</p>
 <img align="left" src="https://raw.githubusercontent.com/lilfrogdev/lilfrogdev/refs/heads/main/assets/frog_dance.gif">
 
 
