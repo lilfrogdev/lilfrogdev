@@ -21,16 +21,47 @@
 
 ❤️ living, loving, learning
 
-<div style="clear: both;"></div>
+<br>
+<br>
+<br>
+<br>
 
 ### cat ~/about.txt
 security engineer by day, working on automation, iam, and infrastructure. at work, i primarily work with aws, python, and terraform. here, youll find random projects related to automation, finance, and security.
 
 ### ls -la goals_and_projects/
 
-<table>
-  <tr>
-    <td>
+<table border="1">
+  <thead>
+    <tr>
+      <th align="left">projects</th>
+      <th align="left">description</th>
+      <th align="left">stack</th>
+      <th align="left">status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">lilfrogdev.com</td>
+      <td align="left">my personal blog where i talk about stuff i learned</td>
+      <td align="left">nuxt, vue</td>
+      <td align="left">building</td>
+    </tr>
+    <tr>
+      <td align="left">tadpole</td>
+      <td align="left">an algo trading bot im building to improve my python skills and learn more about losing money on the market</td>
+      <td align="left">python</td>
+      <td align="left">building</td>
+    </tr>
+    <tr>
+      <td align="left">tradingview-indicators</td>
+      <td align="left">a few indicators i build out for tradingview. mostly 4fun</td>
+      <td align="left">pinescript</td>
+      <td align="left">maintaining</td>
+    </tr>
+  </tbody>
+</table>
+
 <table border="1">
   <thead>
     <tr>
@@ -64,41 +95,6 @@ security engineer by day, working on automation, iam, and infrastructure. at wor
       <td align="left">in progress</td>
     </tr>
   </tbody>
-</table>
-    </td>
-    <td style="padding-left: 20px;">
-<table border="1">
-  <thead>
-    <tr>
-      <th align="left">projects</th>
-      <th align="left">description</th>
-      <th align="left">stack</th>
-      <th align="left">status</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="left">lilfrogdev.com</td>
-      <td align="left">my personal blog where i talk about stuff i learned</td>
-      <td align="left">nuxt, vue</td>
-      <td align="left">building</td>
-    </tr>
-    <tr>
-      <td align="left">tadpole</td>
-      <td align="left">an algo trading bot im building to improve my python skills and learn more about losing money on the market</td>
-      <td align="left">python</td>
-      <td align="left">building</td>
-    </tr>
-    <tr>
-      <td align="left">tradingview-indicators</td>
-      <td align="left">a few indicators i build out for tradingview. mostly 4fun</td>
-      <td align="left">pinescript</td>
-      <td align="left">maintaining</td>
-    </tr>
-  </tbody>
-</table>
-    </td>
-  </tr>
 </table>
 
 ### which lilfrogdev
