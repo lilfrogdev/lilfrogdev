@@ -102,3 +102,4 @@ security engineer by day, working on automation, iam, and infrastructure. at wor
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lilfrogdev)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/lilfrogdev)
 [![Website](https://img.shields.io/badge/Website-FF6B6B?style=for-the-badge&logo=globe&logoColor=white)](https://lilfrogdev.com)
+[![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/lilfrogdev_)
