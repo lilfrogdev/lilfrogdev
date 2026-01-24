@@ -8,10 +8,12 @@
                            |___/                       
 </pre>
 </div>
+
+<div>
 <img align="left" src="https://raw.githubusercontent.com/lilfrogdev/lilfrogdev/refs/heads/main/assets/frog_dance.gif">
 
 
-### `whoami`
+### whoami
 
 🐸 im lilfrogdev
 
@@ -20,11 +22,12 @@
 🪱 favorite snack is gummy worms
 
 ❤️ living, loving, learning
+</div>
 
-### `cat ~/about.txt`
+### cat ~/about.txt
 security engineer by day, working on automation, iam, and infrastructure. at work, i primarily work with aws, python, and terraform. here, youll find random projects related to automation, finance, and security.
 
-### `ls -la goals_and_projects/`
+### ls -la goals_and_projects/
 
 <div style="display: flex; gap: 20px;">
 <table border="1">
@@ -93,7 +96,7 @@ security engineer by day, working on automation, iam, and infrastructure. at wor
 </table>
 </div>
 
-### `which lilfrogdev`
+### which lilfrogdev
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lilfrogdev)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/lilfrogdev)
