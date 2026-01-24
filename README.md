@@ -11,10 +11,90 @@
 <img align="left" src="https://raw.githubusercontent.com/lilfrogdev/lilfrogdev/refs/heads/main/assets/frog_dance.gif">
 
 
-### whoami
+### `whoami`
 
 🐸 im lilfrogdev
 
 🐍 a security engineer with a passion for python
 
+🪱 favorite snack is gummy worms
+
 ❤️ living, loving, learning
+
+### `cat ~/about.txt`
+security engineer by day, working on automation, iam, and infrastructure. at work, i primarily work with aws, python, and terraform. here, youll find random projects related to automation, finance, and security.
+
+### `ls -la goals_and_projects/`
+
+<div style="display: flex; gap: 20px;">
+<table border="1">
+  <thead>
+    <tr>
+      <th align="left">goals</th>
+      <th align="left">status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">oscp certified</td>
+      <td align="left">studying daily</td>
+    </tr>
+    <tr>
+      <td align="left">oswa certified</td>
+      <td align="left">not started</td>
+    </tr>
+    <tr>
+      <td align="left">first bug bounty</td>
+      <td align="left">active on hackerone</td>
+    </tr>
+    <tr>
+      <td align="left">build a blog</td>
+      <td align="left">in progress</td>
+    </tr>
+    <tr>
+      <td align="left">learn rust</td>
+      <td align="left">not started</td>
+    </tr>
+    <tr>
+      <td align="left">build an algo trader</td>
+      <td align="left">in progress</td>
+    </tr>
+  </tbody>
+</table>
+<table border="1">
+  <thead>
+    <tr>
+      <th align="left">projects</th>
+      <th align="left">description</th>
+      <th align="left">stack</th>
+      <th align="left">status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="left">lilfrogdev.com</td>
+      <td align="left">my personal blog where i talk about stuff i learned</td>
+      <td align="left">nuxt, vue</td>
+      <td align="left">building</td>
+    </tr>
+    <tr>
+      <td align="left">tadpole</td>
+      <td align="left">an algo trading bot im building to improve my python skills and learn more about losing money on the market</td>
+      <td align="left">python</td>
+      <td align="left">building</td>
+    </tr>
+    <tr>
+      <td align="left">tradingview-indicators</td>
+      <td align="left">a few indicators i build out for tradingview. mostly 4fun</td>
+      <td align="left">pinescript</td>
+      <td align="left">maintaining</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+### `which lilfrogdev`
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lilfrogdev)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/lilfrogdev)
+[![Website](https://img.shields.io/badge/Website-FF6B6B?style=for-the-badge&logo=globe&logoColor=white)](https://lilfrogdev.com)
