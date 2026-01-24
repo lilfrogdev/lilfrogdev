@@ -5,7 +5,7 @@
  _\.'_'      _.-'   | | | | |_| '__/ _ \ / _` |/ _` |/ _ \ \ / /   `-._      `_`./_
 ( \`. )    //\`     | | | |  _| | | (_) | (_| | (_| |  __/\ V /      '/\\    ( .'/ )
  \_`-'`---'\\__,    |_|_|_|_| |_|  \___/ \__, |\__,_|\___| \_/      ,__//`---'`-'_/
-                                         |___/                       
+                           |___/                       
 </pre>
 </div>
 <img align="left" src="https://raw.githubusercontent.com/lilfrogdev/lilfrogdev/refs/heads/main/assets/frog_dance.gif">
