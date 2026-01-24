@@ -6,7 +6,7 @@
        \_`-'`---'\\__,    |_|_|_|_| |_|  \___/ \__, |\__,_|\___| \_/      ,__//`---'`-'_/
                                                |___/                       
 ```
-<img align="left" src="https://raw.githubusercontent.com/lilfrogdev/lilfrogdev/heads/master/assets/frog_dance.gif">
+<img align="left" src="https://raw.githubusercontent.com/lilfrogdev/lilfrogdev/refs/heads/main/assets/frog_dance.gif">
 
 
 ### whoami
