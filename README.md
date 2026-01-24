@@ -9,9 +9,7 @@
 </pre>
 </div>
 
-<div>
-<img align="left" src="https://raw.githubusercontent.com/lilfrogdev/lilfrogdev/refs/heads/main/assets/frog_dance.gif">
-
+<img align="left" src="https://raw.githubusercontent.com/lilfrogdev/lilfrogdev/refs/heads/main/assets/frog_dance.gif" width="200">
 
 ### whoami
 
@@ -22,14 +20,17 @@
 🪱 favorite snack is gummy worms
 
 ❤️ living, loving, learning
-</div>
+
+<div style="clear: both;"></div>
 
 ### cat ~/about.txt
 security engineer by day, working on automation, iam, and infrastructure. at work, i primarily work with aws, python, and terraform. here, youll find random projects related to automation, finance, and security.
 
 ### ls -la goals_and_projects/
 
-<div style="display: flex; gap: 20px;">
+<table>
+  <tr>
+    <td>
 <table border="1">
   <thead>
     <tr>
@@ -64,6 +65,8 @@ security engineer by day, working on automation, iam, and infrastructure. at wor
     </tr>
   </tbody>
 </table>
+    </td>
+    <td style="padding-left: 20px;">
 <table border="1">
   <thead>
     <tr>
@@ -94,7 +97,9 @@ security engineer by day, working on automation, iam, and infrastructure. at wor
     </tr>
   </tbody>
 </table>
-</div>
+    </td>
+  </tr>
+</table>
 
 ### which lilfrogdev
 
