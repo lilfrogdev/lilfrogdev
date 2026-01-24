@@ -22,9 +22,6 @@
 ❤️ living, loving, learning
 
 <br>
-<br>
-<br>
-<br>
 
 ### cat ~/about.txt
 security engineer by day, working on automation, iam, and infrastructure. at work, i primarily work with aws, python, and terraform. here, youll find random projects related to automation, finance, and security.
