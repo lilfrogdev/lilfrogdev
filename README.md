@@ -39,7 +39,7 @@ security engineer by day, working on automation, iam, and infrastructure. at wor
   </thead>
   <tbody>
     <tr>
-      <td align="left">lilfrogdev.com</td>
+      <td align="left"><a href="https://github.com/lilfrogdev/lilfrogblog">lilfrogblog</a></td>
       <td align="left">my personal blog where i talk about stuff i learned</td>
       <td align="left">nuxt, vue</td>
       <td align="left">building</td>
@@ -51,9 +51,9 @@ security engineer by day, working on automation, iam, and infrastructure. at wor
       <td align="left">building</td>
     </tr>
     <tr>
-      <td align="left">tradingview-indicators</td>
-      <td align="left">a few indicators i build out for tradingview. mostly 4fun</td>
-      <td align="left">pinescript</td>
+      <td align="left"><a href="https://github.com/lilfrogdev/tradingview-indicators">tradingview-indicators</a></td>
+      <td align="left">a few indicators i built out for tradingview. mostly 4fun</td>
+      <td align="left">pine script</td>
       <td align="left">maintaining</td>
     </tr>
   </tbody>
