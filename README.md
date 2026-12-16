@@ -1,102 +1,77 @@
-<div align="center">
-<pre>
-  __   ___.--'_`.    _   _  __                     _               .'_`--.___   __
- ( _`.'. -   'o` )  | (_) |/ _|_ __ ___   __ _  __| | _____   __  ( 'o`   - .`.'_ )
- _\.'_'      _.-'   | | | | |_| '__/ _ \ / _` |/ _` |/ _ \ \ / /   `-._      `_`./_
- ( \`. )    //\`     | | | |  _| | | (_) | (_| | (_| |  __/\ V /      '/\\    ( .'/ )
- \_`-'`---'\\__,    |_|_|_|_| |_|  \___/ \__, |\__,_|\___| \_/      ,__//`---'`-'_/
-                           |___/                       
-</pre>
-</div>
+**Building secure systems for the agentic era**
 
-<img align="left" src="https://raw.githubusercontent.com/lilfrogdev/lilfrogdev/refs/heads/main/assets/frog_dance.gif" width="200">
+I'm a security engineer based in Bellevue, WA. I build automated systems and design agentic workflows for security operations. Beyond automation, I secure cloud infrastructure, enforce access controls for users and services, and manage vulnerabilities on critical systems.
 
-### whoami
+Outside of work, I build open-source tools for developers and security engineers, and explore new ways to integrate AI agents into engineering and security workflows. In my free time, you'll usually find me ranking up in TFT, hanging out with my pup, or watching a movie.
 
-🐸 im lilfrogdev
+### Areas of focus
 
-🐍 a security engineer with a passion for python
-
-🪱 favorite snack is gummy worms
-
-❤️ living, loving, learning
-
-<br>
-
-### cat ~/about.txt
-security engineer by day, working on automation, iam, and infrastructure. at work, i primarily work with aws, python, and terraform. here, youll find random projects related to automation, finance, and security.
-
-### ls -la goals_and_projects/
-
-<table border="1">
-  <thead>
-    <tr>
-      <th align="left">projects</th>
-      <th align="left">description</th>
-      <th align="left">stack</th>
-      <th align="left">status</th>
-    </tr>
-  </thead>
+<table>
   <tbody>
     <tr>
-      <td align="left"><a href="https://github.com/lilfrogdev/lilfrogblog">lilfrogblog</a></td>
-      <td align="left">my personal blog where i talk about stuff i learned</td>
-      <td align="left">nuxt, vue</td>
-      <td align="left">building</td>
+      <td width="33%">Security automation</td>
+      <td width="33%">Agentic workflows</td>
+      <td width="33%">Cloud security</td>
     </tr>
     <tr>
-      <td align="left">tadpole</td>
-      <td align="left">an algo trading bot im building to improve my python skills and learn more about losing money on the market</td>
-      <td align="left">python</td>
-      <td align="left">building</td>
-    </tr>
-    <tr>
-      <td align="left"><a href="https://github.com/lilfrogdev/tradingview-indicators">tradingview-indicators</a></td>
-      <td align="left">a few indicators i built out for tradingview. mostly 4fun</td>
-      <td align="left">pine script</td>
-      <td align="left">maintaining</td>
+      <td>Developer tooling</td>
+      <td>Identity &amp; access</td>
+      <td>Vulnerability management</td>
     </tr>
   </tbody>
 </table>
 
-<table border="1">
-  <thead>
-    <tr>
-      <th align="left">goals</th>
-      <th align="left">status</th>
-    </tr>
-  </thead>
+### Notable projects
+
+<table>
   <tbody>
     <tr>
-      <td align="left">oscp certified</td>
-      <td align="left">studying daily</td>
+      <td align="center" width="56">
+        <a href="https://github.com/lilfrogdev/vulnfrog">
+          <img src="assets/vulnfrog.webp" width="38" height="38" alt="Vulnfrog" />
+        </a>
+      </td>
+      <td width="44%">
+        <a href="https://github.com/lilfrogdev/vulnfrog"><strong>Vulnfrog</strong></a><br />
+        Agent-native security for Linux servers
+      </td>
+      <td align="center" width="56">
+        <a href="https://github.com/lilfrogdev/lilfrogtheme">
+          <img src="assets/lilfrogtheme.webp" width="38" height="38" alt="lilfrogtheme" />
+        </a>
+      </td>
+      <td width="44%">
+        <a href="https://github.com/lilfrogdev/lilfrogtheme"><strong>lilfrogtheme</strong></a><br />
+        A light theme for editors and terminals
+      </td>
     </tr>
     <tr>
-      <td align="left">oswa certified</td>
-      <td align="left">not started</td>
-    </tr>
-    <tr>
-      <td align="left">first bug bounty</td>
-      <td align="left">active on hackerone</td>
-    </tr>
-    <tr>
-      <td align="left">build a blog</td>
-      <td align="left">in progress</td>
-    </tr>
-    <tr>
-      <td align="left">learn rust</td>
-      <td align="left">not started</td>
-    </tr>
-    <tr>
-      <td align="left">build an algo trader</td>
-      <td align="left">in progress</td>
+      <td align="center" width="56">
+        <a href="https://tftlabs.gg">
+          <img src="assets/tftlabs.webp" width="38" height="38" alt="TFTLabs.gg" />
+        </a>
+      </td>
+      <td width="44%">
+        <a href="https://tftlabs.gg"><strong>TFTLabs.gg</strong></a><br />
+        Teamfight Tactics stats and comps
+      </td>
+      <td align="center" width="56">
+        <a href="https://github.com/lilfrogdev/herdr-workspace-manager">
+          <img src="assets/herdr.webp" width="38" height="38" alt="Herdr Workspace Manager" />
+        </a>
+      </td>
+      <td width="44%">
+        <a href="https://github.com/lilfrogdev/herdr-workspace-manager"><strong>Herdr Workspace Manager</strong></a><br />
+        A keyboard-driven workspace picker
+      </td>
     </tr>
   </tbody>
 </table>
 
-### which lilfrogdev
+Want to work together? Drop me a line at [dev@lilfrogdev.com](mailto:dev@lilfrogdev.com).
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lilfrogdev)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/lilfrogdev)
-[![Website](https://img.shields.io/badge/Website-FF6B6B?style=for-the-badge&logo=globe&logoColor=white)](https://lilfrogdev.com)
-[![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/lilfrogdev_)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/meadow-night.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/meadow-day.webp" />
+  <img src="assets/meadow-day.webp" width="100%" alt="Pixel-art meadow landscape" />
+</picture>
