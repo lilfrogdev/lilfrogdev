@@ -1,21 +1,21 @@
 **Building secure systems for the agentic era**
 
-I'm a security engineer based in Bellevue, WA. I build automated systems and design agentic workflows for security operations. Beyond automation, I secure cloud infrastructure, enforce access controls for users and services, and manage vulnerabilities on critical systems.
+I'm a security software engineer based in Bellevue, WA. I build security automation, identity systems, and agentic workflows in Go and Python. My day-to-day work covers cloud and Linux infrastructure, centralized authentication, and vulnerability remediation.
 
-Outside of work, I build open-source tools for developers and security engineers, and explore new ways to integrate AI agents into engineering and security workflows. In my free time, you'll usually find me ranking up in TFT, hanging out with my pup, or watching a movie.
+Outside of work, I build open-source security and developer tools, including [Vulnfrog](https://vulnfrog.com), an agent-first, MCP-led security tool for servers. I'm constantly exploring new ways to integrate AI agents into engineering and security workflows. In my free time, you'll usually find me ranking up in TFT, hanging out with my pup, or watching a movie.
 
 ### Areas of focus
 
 <table>
   <tbody>
     <tr>
-      <td width="33%">Security automation</td>
-      <td width="33%">Agentic workflows</td>
-      <td width="33%">Cloud security</td>
+      <td width="33%">Identity &amp; access</td>
+      <td width="33%">Agentic security</td>
+      <td width="33%">Cloud &amp; Linux security</td>
     </tr>
     <tr>
+      <td>Security automation</td>
       <td>Developer tooling</td>
-      <td>Identity &amp; access</td>
       <td>Vulnerability management</td>
     </tr>
   </tbody>
@@ -33,36 +33,16 @@ Outside of work, I build open-source tools for developers and security engineers
       </td>
       <td width="44%">
         <a href="https://github.com/lilfrogdev/vulnfrog"><strong>Vulnfrog</strong></a><br />
-        Agent-native security for Linux servers
+        Agent-first, MCP-led security for servers
       </td>
-      <td align="center" width="56">
-        <a href="https://github.com/lilfrogdev/lilfrogtheme">
-          <img src="assets/lilfrogtheme.webp" width="38" height="38" alt="lilfrogtheme" />
-        </a>
-      </td>
-      <td width="44%">
-        <a href="https://github.com/lilfrogdev/lilfrogtheme"><strong>lilfrogtheme</strong></a><br />
-        A light theme for editors and terminals
-      </td>
-    </tr>
-    <tr>
       <td align="center" width="56">
         <a href="https://tftlabs.gg">
-          <img src="assets/tftlabs.webp" width="38" height="38" alt="TFTLabs.gg" />
+          <img src="assets/tftlabs.webp" width="38" height="38" alt="TFT Labs" />
         </a>
       </td>
       <td width="44%">
-        <a href="https://tftlabs.gg"><strong>TFTLabs.gg</strong></a><br />
+        <a href="https://tftlabs.gg"><strong>TFT Labs</strong></a><br />
         Teamfight Tactics stats and comps
-      </td>
-      <td align="center" width="56">
-        <a href="https://github.com/lilfrogdev/herdr-workspace-manager">
-          <img src="assets/herdr.webp" width="38" height="38" alt="Herdr Workspace Manager" />
-        </a>
-      </td>
-      <td width="44%">
-        <a href="https://github.com/lilfrogdev/herdr-workspace-manager"><strong>Herdr Workspace Manager</strong></a><br />
-        A keyboard-driven workspace picker
       </td>
     </tr>
   </tbody>
